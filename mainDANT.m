@@ -100,6 +100,11 @@ for i_iter = 1:n_iter_motion_estimation
     waveforms_corrected = computeCorrectedWaveforms(user_settings, waveforms_all, channel_locations, sessions, locations, Motion);
 end
 
+% Save the retained motion, including any early-stop rollback.
+if user_settings.save_intermediate_results
+    save(fullfile(user_settings.output_folder, 'Motion.mat'), 'Motion', '-nocompression', '-v7.3');
+end
+
 % save the intermediate result
 save(fullfile(user_settings.output_folder, 'resultIter.mat'), 'resultIter', '-nocompression', '-v7.3');
 

@@ -171,6 +171,8 @@ An example configuration utilizing an initial temporal-only round followed by wa
 
 The good news is that users do not need to manually repeat the final feature set to set up automatic convergence. When ``repeat_last_feature_set`` is ``true``, DANT reuses the last listed feature set until ``stop_early`` terminates the loop or ``max_iter`` is reached. The pipeline monitors the match count after each iteration. If a new motion estimate fails to increase the number of matched unit pairs relative to the previous state, the process terminates immediately and reverts to the last optimal result. This early-stopping mechanism helps maintain stable tracking, prevents overfitting, and reduces computation time by exiting as soon as convergence is reached.
 
+When motion estimation finishes, the saved motion parameters correspond to the retained state used for waveform correction, including any early-stop rollback; MATLAB writes ``Motion.mat`` only when ``save_intermediate_results`` is ``true``.
+
 See :ref:`Change default settings <motion_correction_features_label>` for details on modifying these parameters in your specific configuration file.
 
 .. _shared_motion_label:

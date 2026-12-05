@@ -1,13 +1,28 @@
 Tutorials (Python)
 ==================
 
-Run the tutorial in Colab: |colab_badge|
+Try either tutorial in Google Colab.
+
+- **pyDANT demo** |colab_badge|
+
+  Track neurons on a single shank using a ready-to-use example dataset.
+
+- **SpikeInterface + pyDANT** |spikeinterface_colab_badge|
+
+  Use SpikeInterface to prepare pyDANT inputs from Kilosort results for Mouse 1
+  (AL032), track neurons across 12 sessions, and add the track IDs to each
+  session's SpikeInterface sorting object.
 
 .. |colab_badge| image:: https://colab.research.google.com/assets/colab-badge.svg
    :target: https://colab.research.google.com/github/jiumao2/pyDANT/blob/master/pyDANT_colab_demo.ipynb
-   :alt: Run the tutorial in Colab
+   :alt: Open the pyDANT demo in Colab
 
-This page describes the local pyDANT workflow. If you want to try pyDANT in a browser without local setup or pre-downloading data, use the Colab tutorial above. For local analysis, make sure pyDANT is installed correctly. If you have not installed pyDANT yet, please refer to the :doc:`Installation <Installation>` section.
+.. |spikeinterface_colab_badge| image:: https://colab.research.google.com/assets/colab-badge.svg
+   :target: https://colab.research.google.com/github/jiumao2/pyDANT/blob/master/pyDANT_spikeinterface_mouse_colab.ipynb
+   :alt: Open the SpikeInterface + pyDANT tutorial in Colab
+
+To run pyDANT locally, follow the :doc:`installation instructions <Installation_Python>`
+and then the steps below.
 
 .. _prepare_the_data_python_label:
 
